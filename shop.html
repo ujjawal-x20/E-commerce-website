@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Shop • NeonCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div class="bg-animation" id="particles"></div>
+
+    <!-- Navbar Reuse -->
+    <nav class="shop-nav">
+        <a href="index.html" class="logo">NeonCart</a>
+        <a href="cart.html" class="cart-link">🛒</a>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title" data-text="SHOP">SHOP</h2>
+
+        <div class="shop-filters">
+            <select class="shop-select">
+                <option>Sort by: Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest First</option>
+            </select>
+
+            <select class="shop-select">
+                <option>All Categories</option>
+                <option>Keyboards</option>
+                <option>Audio</option>
+                <option>Lighting</option>
+                <option>Accessories</option>
+            </select>
+        </div>
+
+        <div class="products-grid">
+            <!-- Auto-reuse product cards from home page -->
+            <div class="product-card">
+                <div class="product-img neon-gradient"></div>
+                <div class="product-body">
+                    <h3>Neon Keyboard</h3>
+                    <p>RGB hot-swap mechanical switches.</p>
+                    <div class="product-footer">
+                        <span class="price">₹3,999</span>
+                        <a href="product.html" class="primary-btn">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img neon-gradient"></div>
+                <div class="product-body">
+                    <h3>Studio Headset</h3>
+                    <p>Soft cushions and RGB accents.</p>
+                    <div class="product-footer">
+                        <span class="price">₹4,499</span>
+                        <a href="product.html" class="primary-btn">View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- add more cards as needed -->
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
